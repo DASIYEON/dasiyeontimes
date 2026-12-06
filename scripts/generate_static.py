@@ -187,6 +187,7 @@ def build_article(a, arts):
     og_image = a["image"] or DEFAULT_OG_IMAGE
     hero_fig = (f'<img src="{esc(a["image"])}" alt="{esc(a["title"])}" fetchpriority="high" decoding="async">'
                 if a["image"] else '<div class="article-fallback"></div>')
+    hero_fig += hero_credit_html(a).replace('<p class="hero-credit">', '<figcaption class="article-credit">').replace('</p>', '</figcaption>')
     preload = (f'<link rel="preload" as="image" href="{esc(a["image"])}" fetchpriority="high">'
                if a["image"] else "")
     jsonld = json.dumps({
