@@ -709,6 +709,14 @@
               style="font-size:12px;"
               oninput="handleUrlInput(this.value)">
 
+            <!-- 이미지 출처 표기 (홈 대표기사 이미지 아래에 표시) -->
+            <div class="url-divider">이미지 출처 표기</div>
+            <input type="text" class="form-input" id="art-img-credit" list="img-credit-options"
+              value="AI 생성 이미지" maxlength="60"
+              placeholder="예: AI 생성 이미지 / 자료: 중소벤처기업부 (비우면 표시 안 함)"
+              style="font-size:12px;">
+            <datalist id="img-credit-options"><option value="AI 생성 이미지"><option value="자료: "><option value="사진: "></datalist>
+
             <p style="font-size:10px;color:var(--text-light);margin-top:8px;line-height:1.7;">
               💡 이미지를 선택하면 Supabase 저장소에 자동 업로드되고<br>
               주소만 기사에 저장됩니다. (용량 걱정 없음)
@@ -878,6 +886,7 @@
         body: a.body || '',
         category: a.category || '',
         image: a.image || '',
+        imageCredit: a.image_credit ?? 'AI 생성 이미지',
         author: a.author || '최형규',
         status: a.status || '발행',
         date: a.created_at || '',
@@ -1334,6 +1343,7 @@ JSON 형식:
       body:     document.getElementById('art-body').innerHTML,
       category: document.querySelector('input[name="category"]:checked')?.value || '',
       image:    finalImg,
+      imageCredit: (document.getElementById('art-img-credit')?.value ?? 'AI 생성 이미지').trim().slice(0,60),
       author:   document.getElementById('art-author').value.trim() || '최형규',
       status:   status,
       date:     new Date().toISOString(),
@@ -1413,6 +1423,7 @@ JSON 형식:
         body: article.body,
         category: article.category,
         image: article.image || '',
+        image_credit: article.imageCredit ?? 'AI 생성 이미지',
         author: article.author,
         status: article.status,
         date_str: article.dateStr,
@@ -1444,6 +1455,7 @@ JSON 형식:
     document.getElementById('art-summary').value = '';
     document.getElementById('art-body').innerHTML = '';
     document.getElementById('art-img-url').value = '';
+    { const c = document.getElementById('art-img-credit'); if(c) c.value = 'AI 생성 이미지'; }
     document.getElementById('art-author').value = '최형규';
     document.querySelectorAll('input[name="category"]').forEach(r => r.checked = false);
     document.getElementById('char-count').textContent = '0자';
@@ -1544,6 +1556,7 @@ JSON 형식:
     document.getElementById('art-body').innerHTML = a.body;
     document.getElementById('art-author').value  = a.author;
     // 이미지 복원
+    { const c = document.getElementById('art-img-credit'); if(c) c.value = a.imageCredit ?? 'AI 생성 이미지'; }
     if(a.image) {
       document.getElementById('art-img-url').value = a.image;
       const prev = document.getElementById('img-preview');
