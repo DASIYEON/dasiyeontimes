@@ -72,6 +72,7 @@ def norm(a):
         "body": a.get("body") or "<p>본문 내용이 없습니다.</p>",
         "category": a.get("category") or "컬럼",
         "image": a.get("image") or "",
+        "image_credit": a.get("image_credit"),
         "author": a.get("author") or "최형규",
         "date_str": a.get("date_str") or fmt_date(a.get("created_at") or a.get("date")),
         "date_iso": date_iso(a),
@@ -146,6 +147,15 @@ def sections_html(arts):
     return "".join(out)
 
 
+def hero_credit_html(top):
+    """대표이미지 출처 표기. 값이 없으면 기본 문구, 빈 문자열이면 표시하지 않는다."""
+    if not top.get("image"):
+        return ""
+    credit = top.get("image_credit")
+    credit = "AI 생성 이미지" if credit is None else str(credit).strip()[:60]
+    return f'<p class="hero-credit">{esc(credit)}</p>' if credit else ""
+
+
 def build_index(arts):
     tpl = load_template("index.template.html")
     top = arts[0]
@@ -155,6 +165,7 @@ def build_index(arts):
             .replace("{{PRELOAD}}", preload)
             .replace("{{TOP_ID}}", esc(top["id"]))
             .replace("{{HERO}}", hero_html(top))
+            .replace("{{HERO_CREDIT}}", hero_credit_html(top))
             .replace("{{LATEST}}", latest_html(arts))
             .replace("{{SECTIONS}}", sections_html(arts)))
 
