@@ -4,7 +4,11 @@ const sanitize = require('sanitize-html');
 const ROOT = [process.cwd(), path.resolve(__dirname, '../..')].find(p => fs.existsSync(path.join(p, 'templates/article.template.html'))) || process.cwd();
 const SITE = 'https://dasiyeontimes.kr';
 const CATS = ['마음','경영','AI','컬럼'];
-const META = 'id,title,summary,category,image,author,status,date_str,created_at';
+// 대표이미지 출처 표기(기자협회 생성형 AI 준칙 5조). 2026-12-06 대표 지시.
+// 기사별 값은 articles.image_credit. 값이 없으면 아래 기본 문구, 빈 문자열이면 표시하지 않는다.
+const IMAGE_CREDIT = 'AI 생성 이미지';
+const credit = a => a.image ? String(a.image_credit ?? IMAGE_CREDIT).trim().slice(0,60) : '';
+const META = 'id,title,summary,category,image,image_credit,author,status,date_str,created_at';
 // Reuse the site's existing public anon configuration. No new credential or privilege.
 function config() {
   const s = fs.readFileSync(path.join(ROOT, 'assets/site.js'), 'utf8');
@@ -41,7 +45,7 @@ function image(a, eager=false) { return a.image?`<img src="${esc(a.image)}" alt=
 function card(a, cls='card') { return `<article class="${cls}"><a href="${href(a)}"><div class="card-img">${image(a)}</div><div class="card-body"><span class="tag">${esc(a.category)}</span><h3>${esc(a.title)}</h3><p>${esc(a.summary)}</p><div class="meta">${esc(a.author)} · ${esc(a.dateStr)}</div></div></a></article>`; }
 function home(arts) {
   const top=arts[0];
-  let result=fill('templates/index.template.html',{TOP_ID:top?.id||'',PRELOAD:'',HERO:top?`<a href="${href(top)}" style="position:absolute;inset:0;z-index:3" aria-label="${esc(top.title)}"></a>${image(top,true)}<div class="hero-copy"><span class="tag">${esc(top.category)}</span><h1>${esc(top.title)}</h1><p>${esc(top.summary)}</p><div class="meta">${esc(top.author)} · ${esc(top.dateStr)}</div></div>`:'<p class="empty">발행된 기사가 없습니다.</p>',LATEST:arts.slice(0,5).map(a=>`<article class="latest-item"><div class="latest-thumb">${image(a)}</div><div><div class="latest-title"><a href="${href(a)}">${esc(a.title)}</a></div><div class="latest-meta">${esc(a.dateStr)} ${esc(a.category)}</div></div></article>`).join(''),SECTIONS:CATS.map(cat=>`<section class="section"><div class="section-head"><h2>${cat==='컬럼'?'대표 칼럼':cat}</h2><a href="/category.html?cat=${encodeURIComponent(cat)}">더보기 →</a></div><div class="${cat==='컬럼'?'column-cards':'cards'}">${arts.filter(a=>a.category===cat).slice(0,2).map(a=>card(a,cat==='컬럼'?'column-card':'card')).join('')}</div></section>`).join('')});
+  let result=fill('templates/index.template.html',{TOP_ID:top?.id||'',PRELOAD:'',HERO_CREDIT:top&&credit(top)?`<p class="hero-credit">${esc(credit(top))}</p>`:'',HERO:top?`<a href="${href(top)}" style="position:absolute;inset:0;z-index:3" aria-label="${esc(top.title)}"></a>${image(top,true)}<div class="hero-copy"><span class="tag">${esc(top.category)}</span><h1>${esc(top.title)}</h1><p>${esc(top.summary)}</p><div class="meta">${esc(top.author)} · ${esc(top.dateStr)}</div></div>`:'<p class="empty">발행된 기사가 없습니다.</p>',LATEST:arts.slice(0,5).map(a=>`<article class="latest-item"><div class="latest-thumb">${image(a)}</div><div><div class="latest-title"><a href="${href(a)}">${esc(a.title)}</a></div><div class="latest-meta">${esc(a.dateStr)} ${esc(a.category)}</div></div></article>`).join(''),SECTIONS:CATS.map(cat=>`<section class="section"><div class="section-head"><h2>${cat==='컬럼'?'대표 칼럼':cat}</h2><a href="/category.html?cat=${encodeURIComponent(cat)}">더보기 →</a></div><div class="${cat==='컬럼'?'column-cards':'cards'}">${arts.filter(a=>a.category===cat).slice(0,2).map(a=>card(a,cat==='컬럼'?'column-card':'card')).join('')}</div></section>`).join('')});
   // SSR is authoritative: remove old top-ID short circuit and client query duplication.
   result=result.replace(/<script>\s*const _na[\s\S]*?<\/script>/,'');
   return result.replace('</body>', '<script src="/assets/live-ui.js" defer></script></body>');
