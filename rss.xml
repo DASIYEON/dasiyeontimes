@@ -5,8 +5,17 @@
     <link>https://dasiyeontimes.kr/</link>
     <description>회복과 성장의 미디어 — 마음·경영·AI·삶의 통찰을 전합니다</description>
     <language>ko</language>
-    <lastBuildDate>Tue, 15 Dec 2026 09:00:00 +0900</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 09:00:00 +0900</lastBuildDate>
     <atom:link href="https://dasiyeontimes.kr/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>25만 원 바우처 신청 12월 31일로 연장…받은 돈은 2월까지 쓴다</title>
+      <link>https://dasiyeontimes.kr/articles/1797383410940.html</link>
+      <guid isPermaLink="true">https://dasiyeontimes.kr/articles/1797383410940.html</guid>
+      <description>소상공인 경영안정 바우처 25만 원의 신청 마감이 12월 31일(목) 18시로, 사용 기한이 2027년 2월 26일로 늘었다. 중소벤처기업부 12월 15일 수정 공고 내용이다. 아직 신청하지 않았다면 조기 마감에 대비해 서두르고, 이미 받았다면 잔액을 확인해 1·2월 공과금과 연료비에 쓰면 된다.</description>
+      <category>경영</category>
+      <dc:creator>최형규</dc:creator>
+      <pubDate>Wed, 16 Dec 2026 09:00:00 +0900</pubDate>
+    </item>
     <item>
       <title>무전취식·무임승차 신고 하루 약 375건…몇만 원에 신고해도 될까</title>
       <link>https://dasiyeontimes.kr/articles/1797210609191.html</link>
@@ -447,15 +456,6 @@
       <category>마음</category>
       <dc:creator>최형규</dc:creator>
       <pubDate>Wed, 08 Jul 2026 09:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>100만 폐업 시대, 마음 건강은 더 이상 개인 문제가 아니다</title>
-      <link>https://dasiyeontimes.kr/articles/1783442405378.html</link>
-      <guid isPermaLink="true">https://dasiyeontimes.kr/articles/1783442405378.html</guid>
-      <description>사상 첫 100만 폐업을 지나온 뒤에도 경영난은 계속되고 있다. 생계 불안과 직업 전환, 기술 변화가 겹치며 마음의 문제는 개인의 감정을 넘어 사회적 재출발 과제로 확장되고 있다.</description>
-      <category>마음</category>
-      <dc:creator>최형규</dc:creator>
-      <pubDate>Tue, 07 Jul 2026 09:00:00 +0900</pubDate>
     </item>
   </channel>
 </rss>
