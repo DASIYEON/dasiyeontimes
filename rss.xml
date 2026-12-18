@@ -5,8 +5,17 @@
     <link>https://dasiyeontimes.kr/</link>
     <description>회복과 성장의 미디어 — 마음·경영·AI·삶의 통찰을 전합니다</description>
     <language>ko</language>
-    <lastBuildDate>Wed, 16 Dec 2026 09:00:00 +0900</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 09:00:00 +0900</lastBuildDate>
     <atom:link href="https://dasiyeontimes.kr/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>AI 예약 전화가 왔다면…예약 확정은 손님과 직접</title>
+      <link>https://dasiyeontimes.kr/articles/1797556209560.html</link>
+      <guid isPermaLink="true">https://dasiyeontimes.kr/articles/1797556209560.html</guid>
+      <description>과학기술정보통신부와 통신·플랫폼 기업이 2026년 12월 15일 무료 서비스 ‘모두의 AI’를 시작했다. SK텔레콤의 에이닷올은 이용자가 승인하면 본인 휴대전화 번호로 가게에 예약 문의를 할 수 있다. 가게는 날짜·시간·인원을 받아 적고, 연락처를 확인한 뒤 손님에게 직접 예약을 확정하면 된다.</description>
+      <category>AI</category>
+      <dc:creator>최형규</dc:creator>
+      <pubDate>Fri, 18 Dec 2026 09:00:00 +0900</pubDate>
+    </item>
     <item>
       <title>25만 원 바우처 신청 12월 31일로 연장…받은 돈은 2월까지 쓴다</title>
       <link>https://dasiyeontimes.kr/articles/1797383410940.html</link>
@@ -447,15 +456,6 @@
       <category>경영</category>
       <dc:creator>최형규</dc:creator>
       <pubDate>Wed, 15 Jul 2026 09:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>&quot;내가 해온 시간이 다 사라진 것 같아요&quot;… 폐업 뒤에 오는 무기력의 정체</title>
-      <link>https://dasiyeontimes.kr/articles/1783534267602.html</link>
-      <guid isPermaLink="true">https://dasiyeontimes.kr/articles/1783534267602.html</guid>
-      <description>한 해 폐업 97만6천 명, 절반은 &#x27;버티다 못해&#x27; 문을 닫았다… 무기력은 나약함이 아니라 역할 상실의 신호다</description>
-      <category>마음</category>
-      <dc:creator>최형규</dc:creator>
-      <pubDate>Wed, 08 Jul 2026 09:00:00 +0900</pubDate>
     </item>
   </channel>
 </rss>
