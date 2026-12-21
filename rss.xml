@@ -5,8 +5,17 @@
     <link>https://dasiyeontimes.kr/</link>
     <description>회복과 성장의 미디어 — 마음·경영·AI·삶의 통찰을 전합니다</description>
     <language>ko</language>
-    <lastBuildDate>Fri, 18 Dec 2026 09:00:00 +0900</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 09:00:00 +0900</lastBuildDate>
     <atom:link href="https://dasiyeontimes.kr/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>노쇼 다음 날 위약금 말 못 꺼냈다면…예약 문자 한 통이 약속이 된다</title>
+      <link>https://dasiyeontimes.kr/articles/1797820809126.html</link>
+      <guid isPermaLink="true">https://dasiyeontimes.kr/articles/1797820809126.html</guid>
+      <description>공정거래위원회가 음식점 노쇼 위약금 기준을 총 이용금액의 10% 이하에서 일반 음식점 20% 이하, 예약 기반 음식점 40% 이하로 바꾼 지 1년이 됐지만, 예약보증금을 받는 식당은 7곳 중 1곳꼴이다. 위약금은 노쇼 뒤에 꺼내면 청구처럼 들리지만, 예약 때 문자로 미리 알리면 서로 맺은 약속이 된다. 바뀐 기준을 쓰기 위한 조건과 바로 쓸 수 있는 예약 확인 문자 예시를 정리했다.</description>
+      <category>마음</category>
+      <dc:creator>최형규</dc:creator>
+      <pubDate>Mon, 21 Dec 2026 09:00:00 +0900</pubDate>
+    </item>
     <item>
       <title>AI 예약 전화가 왔다면…예약 확정은 손님과 직접</title>
       <link>https://dasiyeontimes.kr/articles/1797556209560.html</link>
@@ -447,15 +456,6 @@
       <category>경영</category>
       <dc:creator>최형규</dc:creator>
       <pubDate>Tue, 21 Jul 2026 09:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>재료비 500원 올랐는데 이익은 14.3% 줄었다…환율 1,500원 시대의 생존 계산법</title>
-      <link>https://dasiyeontimes.kr/articles/1784136721418.html</link>
-      <guid isPermaLink="true">https://dasiyeontimes.kr/articles/1784136721418.html</guid>
-      <description>환율·인건비·물가 3중 압박 속, 일괄 가격 인상보다 품목별 원가와 시간대별 수익성 계산이 먼저다</description>
-      <category>경영</category>
-      <dc:creator>최형규</dc:creator>
-      <pubDate>Wed, 15 Jul 2026 09:00:00 +0900</pubDate>
     </item>
   </channel>
 </rss>
