@@ -5,8 +5,17 @@
     <link>https://dasiyeontimes.kr/</link>
     <description>회복과 성장의 미디어 — 마음·경영·AI·삶의 통찰을 전합니다</description>
     <language>ko</language>
-    <lastBuildDate>Mon, 21 Dec 2026 09:00:00 +0900</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 09:00:00 +0900</lastBuildDate>
     <atom:link href="https://dasiyeontimes.kr/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>1월 월급부터 시급 1만700원…직원 1명이면 사장님 월 9만 원 더</title>
+      <link>https://dasiyeontimes.kr/articles/1797993010848.html</link>
+      <guid isPermaLink="true">https://dasiyeontimes.kr/articles/1797993010848.html</guid>
+      <description>2027년 1월 1일부터 최저임금이 시간급 1만700원으로 오르고, 국민연금 보험료율은 9.5%에서 10%로 오른다. 건강보험료율은 7.19%로 그대로다. 최저임금을 받는 전일제 직원 1명을 둔 사장님이라면 임금과 사업주 부담 국민연금·건강보험료를 합쳐 한 달에 약 9만 1천 원이 더 든다(편집자 단순 계산).</description>
+      <category>경영</category>
+      <dc:creator>최형규</dc:creator>
+      <pubDate>Wed, 23 Dec 2026 09:00:00 +0900</pubDate>
+    </item>
     <item>
       <title>노쇼 다음 날 위약금 말 못 꺼냈다면…예약 문자 한 통이 약속이 된다</title>
       <link>https://dasiyeontimes.kr/articles/1797820809126.html</link>
@@ -447,15 +456,6 @@
       <category>AI</category>
       <dc:creator>최형규</dc:creator>
       <pubDate>Fri, 31 Jul 2026 09:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>매출이 늘어도 적자는 줄지 않는다</title>
-      <link>https://dasiyeontimes.kr/articles/1784655115546.html</link>
-      <guid isPermaLink="true">https://dasiyeontimes.kr/articles/1784655115546.html</guid>
-      <description>2026년 6월 소상공인 체감경기지수는 63.6으로 전월보다 4.3포인트 하락했고, 7월 전망지수도 77.3에 그쳤다. 2027년 최저임금이 시간당 1만700원으로 결정되고 자영업자 대출이 1,095조원을 넘어선 가운데, 소상공인은 매출 확대만 기대하기보다 인건비·부채·고정비를 포함한 현금흐름 구조를 먼저 점검해야 한다.</description>
-      <category>경영</category>
-      <dc:creator>최형규</dc:creator>
-      <pubDate>Tue, 21 Jul 2026 09:00:00 +0900</pubDate>
     </item>
   </channel>
 </rss>
