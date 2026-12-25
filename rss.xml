@@ -5,8 +5,17 @@
     <link>https://dasiyeontimes.kr/</link>
     <description>회복과 성장의 미디어 — 마음·경영·AI·삶의 통찰을 전합니다</description>
     <language>ko</language>
-    <lastBuildDate>Wed, 23 Dec 2026 09:00:00 +0900</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 09:00:00 +0900</lastBuildDate>
     <atom:link href="https://dasiyeontimes.kr/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>사장님이 AI에 맡긴 건 &#x27;매일 하던 일&#x27;…빵 폐기율 18%→7.1%</title>
+      <link>https://dasiyeontimes.kr/articles/1798166409937.html</link>
+      <guid isPermaLink="true">https://dasiyeontimes.kr/articles/1798166409937.html</guid>
+      <description>중소벤처기업부가 2026년 12월 22일 공개한 소상공인 AI 경진대회 본선 사례에서는 메뉴 번역, 상담 답변, 수요 예측처럼 매일 되풀이하는 일에 AI를 활용한 가게들이 소개됐다. 한 관광지 베이커리의 빵 폐기율은 상반기 평균 18%에서 하반기 7.1%로 줄었다. 큰 비용을 들이기 전에 반복하는 일 하나를 골라 무료 AI로 시험해 보는 것부터 시작할 수 있다.</description>
+      <category>AI</category>
+      <dc:creator>최형규</dc:creator>
+      <pubDate>Fri, 25 Dec 2026 09:00:00 +0900</pubDate>
+    </item>
     <item>
       <title>1월 월급부터 시급 1만700원…직원 1명이면 사장님 월 9만 원 더</title>
       <link>https://dasiyeontimes.kr/articles/1797993010848.html</link>
@@ -447,15 +456,6 @@
       <category>경영</category>
       <dc:creator>최형규</dc:creator>
       <pubDate>Mon, 03 Aug 2026 09:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>“생성형 AI 썼다고 과태료?” 소상공인이 AI기본법에서 진짜 봐야 할 것</title>
-      <link>https://dasiyeontimes.kr/articles/1785519526081.html</link>
-      <guid isPermaLink="true">https://dasiyeontimes.kr/articles/1785519526081.html</guid>
-      <description>생성형 AI를 사용했다는 사실만으로 곧바로 과태료 대상이 되는 것은 아니다. 다만 고객에게 AI 기능을 제공하거나 채용·의료·대출처럼 권리에 영향을 주는 판단에 활용한다면 별도 점검이 필요하다. 인공지능기본법 시행 반년을 맞아 소상공인이 구분해야 할 적용 기준과 여섯 가지 실무 점검 항목을 정리했다.</description>
-      <category>AI</category>
-      <dc:creator>최형규</dc:creator>
-      <pubDate>Fri, 31 Jul 2026 09:00:00 +0900</pubDate>
     </item>
   </channel>
 </rss>
